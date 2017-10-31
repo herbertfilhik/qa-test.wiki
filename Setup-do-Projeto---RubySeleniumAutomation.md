@@ -2,7 +2,7 @@ Setup do Projeto
 
 - Acessar (https://rubyinstaller.org/) e baixar a última versão do installer para seu Sistema Operacional
 - Baixar em (http://adoxa.altervista.org/ansicon/) a última versão
-- Baixar o projeto em (link Git)
+- Baixar o projeto em (https://github.com/herbertfilhik/qa-test)
 - Instalar as gems abaixo:
    gem install capybara
    gem install cucumber
