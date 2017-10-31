@@ -4,7 +4,7 @@ Setup do Projeto
 
 - Baixar em (http://adoxa.altervista.org/ansicon/) a última versão e executar o comando (ex windows: C:\ansi166\x64\ansicon.exe)
 
-- Baixar o projeto em (https://github.com/herbertfilhik/qa-test)
+- Baixar o projeto em (https://github.com/herbertfilhik/qa-test/tree/herbertqatestecatho)
 
 - Instalar as gems abaixo ou rodar o comando (bundle install) dentro da pasta (RubySeleniumAutomation):
 *    gem install capybara
