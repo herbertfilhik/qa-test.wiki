@@ -12,15 +12,15 @@ _- Baixar o projeto em (https://github.com/herbertfilhik/qa-test/tree/herbertqat
 _- Abrir terminal (ex: no windows é o CMD) e acessar o projeto (RubySeleniumAutomation)_
 
 _- Instalar as gems abaixo ou rodar o comando (bundle install) dentro da pasta (RubySeleniumAutomation):_
-* _   gem install capybara
-* _   gem install cucumber
-* _   gem install geckodriver-helper
-* _   gem install gherkin
-* _   gem install rails
-* _   gem install rake
-* _   gem install rspec
-* _   gem install selenium
-* _   gem install selenium-webdriver
+*    gem install capybara
+*    gem install cucumber
+*    gem install geckodriver-helper
+*    gem install gherkin
+*    gem install rails
+*    gem install rake
+*    gem install rspec
+*    gem install selenium
+*    gem install selenium-webdriver
 
 _- Validar se as gems acima foram instaladas com sucesso pelo comando (gem list --local |more)_
    
