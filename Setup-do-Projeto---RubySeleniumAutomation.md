@@ -2,7 +2,7 @@ Setup do Projeto
 
 - Acessar (https://rubyinstaller.org/) e baixar a última versão do installer para seu Sistema Operacional
 
-- Baixar em (http://adoxa.altervista.org/ansicon/) a última versão
+- Baixar em (http://adoxa.altervista.org/ansicon/) a última versão e executar o comando (ex windows: C:\ansi166\x64\ansicon.exe)
 
 - Baixar o projeto em (https://github.com/herbertfilhik/qa-test)
 
