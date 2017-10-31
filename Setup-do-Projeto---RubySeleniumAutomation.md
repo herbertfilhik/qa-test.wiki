@@ -16,5 +16,7 @@ Setup do Projeto
 *    gem install rspec
 *    gem install selenium
 *    gem install selenium-webdriver 
+
+- Validar se as gems acima foram instaladas com sucesso pelo comando (gem list --local |more)
    
-- Acessar (\RubySeleniumAutomation) e digitar cucumber --init
+- Acessar (\RubySeleniumAutomation) e digitar o comando (cucumber)
