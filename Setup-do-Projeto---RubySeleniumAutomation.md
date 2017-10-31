@@ -27,4 +27,4 @@ _- Validar se as gems acima foram instaladas com sucesso pelo comando (gem list 
 _- Acessar (\RubySeleniumAutomation) e digitar o comando (cucumber)_
 
 _obs: alterar na linha 14 do arquivo env.rb o path para utilizar o chromedriver baixado_
-_ex -->   Selenium::WebDriver::Chrome.driver_path=("C:/teste/chromedriver_win32/chromedriver.exe")_
+* ex -->   Selenium::WebDriver::Chrome.driver_path=("C:/teste/chromedriver_win32/chromedriver.exe")_
