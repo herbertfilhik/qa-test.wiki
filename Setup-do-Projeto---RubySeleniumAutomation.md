@@ -1,17 +1,20 @@
 Setup do Projeto
 
 - Acessar (https://rubyinstaller.org/) e baixar a última versão do installer para seu Sistema Operacional
+
 - Baixar em (http://adoxa.altervista.org/ansicon/) a última versão
+
 - Baixar o projeto em (https://github.com/herbertfilhik/qa-test)
+
 - Instalar as gems abaixo:
-   gem install capybara
-   gem install cucumber
-   gem install geckodriver-helper
-   gem install gherkin 
-   gem install rails
-   gem install rake 
-   gem install rspec
-   gem install selenium
-   gem install selenium-webdriver 
-   webdrivers
+*    gem install capybara
+*    gem install cucumber
+*    gem install geckodriver-helper
+*    gem install gherkin 
+*    gem install rails
+*    gem install rake 
+*    gem install rspec
+*    gem install selenium
+*    gem install selenium-webdriver 
+   
 - Acessar (\RubySeleniumAutomation) e digitar cucumber --init
