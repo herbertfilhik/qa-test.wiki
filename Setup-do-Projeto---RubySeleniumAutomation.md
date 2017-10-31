@@ -6,7 +6,7 @@ Setup do Projeto
 
 - Baixar o projeto em (https://github.com/herbertfilhik/qa-test)
 
-- Instalar as gems abaixo:
+- Instalar as gems abaixo ou rodar o comando (bundle install) dentro da pasta (RubySeleniumAutomation):
 *    gem install capybara
 *    gem install cucumber
 *    gem install geckodriver-helper
